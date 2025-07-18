@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Resume Enhancer",
+  "description": "An elegant, professional resume viewer that uses AI to calculate a job match score and generate a tailored version of the resume for download.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
